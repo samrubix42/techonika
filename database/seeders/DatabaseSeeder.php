@@ -35,5 +35,7 @@ class DatabaseSeeder extends Seeder
         $this->call(\Database\Seeders\CaseStudyCategorySeeder::class);
         // Client case studies (SEO + SMO)
         $this->call(\Database\Seeders\ClientCaseStudySeeder::class);
+        // Website design & development case studies
+        $this->call(\Database\Seeders\WebDevelopmentCaseStudySeeder::class);
     }
 }

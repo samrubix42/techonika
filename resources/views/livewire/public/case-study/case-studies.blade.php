@@ -1,7 +1,15 @@
+@php $isWebDev = $category === 'web-development'; @endphp
+
 @section('meta')
-    <title>Case Studies | Real Projects &amp; Results by Technonika</title>
-    <meta name="description" content="Explore Technonika case studies: real client projects in web development, digital marketing and SEO, with the challenges, solutions and measurable results.">
-    <meta name="keywords" content="case studies, client projects, web development case study, digital marketing results, SEO case study, Technonika">
+    @if ($isWebDev)
+        <title>Website Design &amp; Development Portfolio | Techonika</title>
+        <meta name="description" content="Explore Techonika’s website design and development case studies across e-commerce, healthcare, hospitality, travel, architecture and professional services.">
+        <meta name="keywords" content="website design and development, website development company, custom website development, e-commerce website development, business website design, responsive website development, Laravel development, SEO-friendly website">
+    @else
+        <title>Case Studies | Real Projects &amp; Results by Technonika</title>
+        <meta name="description" content="Explore Technonika case studies: real client projects in web development, digital marketing and SEO, with the challenges, solutions and measurable results.">
+        <meta name="keywords" content="case studies, client projects, web development case study, digital marketing results, SEO case study, Technonika">
+    @endif
 @endsection
 
 <div class="bg-black text-white">
@@ -17,16 +25,31 @@
                 <i class="ri-award-line"></i> Case Studies
             </span>
 
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-light leading-tight mb-6">
-                Real Projects.
-                <br class="hidden sm:block">
-                <span class="font-semibold text-primary">Measurable Results.</span>
-            </h1>
+            @if ($isWebDev)
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-light leading-tight mb-6">
+                    Our Work:
+                    <br class="hidden sm:block">
+                    <span class="font-semibold text-primary">Website Design &amp; Development Portfolio</span>
+                </h1>
 
-            <p class="text-white/70 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
-                A closer look at how <span class="text-white font-medium">Techonika</span> helps businesses
-                solve real problems: the challenge, our approach, and the outcome.
-            </p>
+                <p class="text-white/70 max-w-3xl mx-auto text-base sm:text-lg leading-relaxed">
+                    Every business needs a website that makes it easy for people to understand its services, explore its work and get in touch.
+                    At <span class="text-white font-medium">Techonika</span>, we design and develop websites around each client's goals, audience and day-to-day requirements.
+                    Our website development projects include business websites, e-commerce platforms, portfolio websites, hotel websites, travel websites and healthcare websites.
+                    Explore a selection of our work below.
+                </p>
+            @else
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-light leading-tight mb-6">
+                    Real Projects.
+                    <br class="hidden sm:block">
+                    <span class="font-semibold text-primary">Measurable Results.</span>
+                </h1>
+
+                <p class="text-white/70 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
+                    A closer look at how <span class="text-white font-medium">Techonika</span> helps businesses
+                    solve real problems: the challenge, our approach, and the outcome.
+                </p>
+            @endif
 
             <!-- Quick stats (real counts) -->
             <div class="mt-10 inline-flex flex-wrap justify-center divide-x divide-white/10 rounded-2xl bg-white/[0.03] border border-white/10">

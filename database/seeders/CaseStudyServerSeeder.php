@@ -47,5 +47,6 @@ class CaseStudyServerSeeder extends Seeder
 
         // 3 + 4. Categories and client case studies
         $this->call(ClientCaseStudySeeder::class); // calls CaseStudyCategorySeeder itself
+        $this->call(WebDevelopmentCaseStudySeeder::class);
     }
 }
