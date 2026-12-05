@@ -4,7 +4,7 @@
             <!-- Brand -->
             <div class="lg:w-1/3">
                 <a href="/" class="flex items-center gap-3">
-                    <img src="{{ asset('footerlogo.png') }}" alt="TECHNONIKA" class="w-28 h-auto object-contain" />
+                    <img width="400" height="139" src="{{ asset('footerlogo.webp') }}" alt="TECHNONIKA" class="w-28 h-auto object-contain" />
                 </a>
                 <p class="mt-4 text-gray-300 max-w-sm">
                     We build powerful digital solutions that help businesses scale, automate and innovate — with clarity and impact.

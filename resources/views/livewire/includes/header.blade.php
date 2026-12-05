@@ -30,7 +30,7 @@
 
       <!-- LOGO -->
       <a href="{{ route('home') }}" aria-label="Techonika home">
-        <img src="{{ asset('logo.png') }}" alt="Techonika" width="400" height="110" class="h-9 md:h-11 w-auto">
+        <img src="{{ asset('logo.webp') }}" alt="Techonika" width="400" height="110" class="h-9 md:h-11 w-auto">
       </a>
 
       <!-- DESKTOP NAV -->

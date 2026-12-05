@@ -15,7 +15,7 @@
 <div class="bg-black text-white">
 
     <!-- ================== HERO ================== -->
-    <section class="relative pt-24 pb-14 overflow-hidden">
+    <section class="relative pt-10 pb-14 overflow-hidden">
         <div class="absolute -top-24 -left-24 w-96 h-96 bg-primary/20 rounded-full blur-3xl"></div>
         <div class="absolute top-10 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
 
@@ -104,7 +104,7 @@
                            transition-all duration-300 hover:border-primary/40 hover:shadow-2xl hover:shadow-primary/10">
                     <div class="relative aspect-[16/10] lg:aspect-auto lg:min-h-[400px] overflow-hidden bg-neutral-900">
                         @if ($featured->featured_image)
-                            <img src="{{ asset('storage/' . $featured->featured_image) }}" alt="{{ $featured->project_name }}"
+                            <img src="{{ asset('storage/' . $featured->featured_image) }}" alt="{{ $featured->project_name }}" width="1600" height="1000"
                                 class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
                         @else
                             <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-primary/20 to-transparent">

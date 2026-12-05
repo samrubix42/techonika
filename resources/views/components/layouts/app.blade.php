@@ -110,6 +110,13 @@
     <livewire:includes.header />
 
     <main class="min-h-screen max-w-full bg-black overflow-x-hidden">
+        {{-- Breadcrumb: pages can override with @section('breadcrumb'), otherwise built from App\Support\Breadcrumbs --}}
+        @hasSection('breadcrumb')
+            @yield('breadcrumb')
+        @else
+            <x-breadcrumb :items="\App\Support\Breadcrumbs::current()" />
+        @endif
+
         {{ $slot }}
         <a href="https://wa.me/918810599816?text=Hello%20I%20want%20to%20know%20more%20about%20your%20services"
             target="_blank"

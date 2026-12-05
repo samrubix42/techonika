@@ -18,6 +18,21 @@ ServerSignature Off
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # -----------------------------------------------------------------
+    #  Canonical host: everything -> https://www.techonika.com (301, one hop)
+    #  Only matches techonika.com hosts, so localhost / staging are unaffected.
+    #  X-Forwarded-Proto check avoids a redirect loop behind Cloudflare / a proxy.
+    # -----------------------------------------------------------------
+    # http(s)://techonika.com/...  ->  https://www.techonika.com/...
+    RewriteCond %{HTTP_HOST} ^techonika\.com$ [NC]
+    RewriteRule ^ https://www.techonika.com%{REQUEST_URI} [R=301,L,NE]
+
+    # http://www.techonika.com/...  ->  https://www.techonika.com/...
+    RewriteCond %{HTTP_HOST} ^www\.techonika\.com$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+    RewriteRule ^ https://www.techonika.com%{REQUEST_URI} [R=301,L,NE]
+
     # Never serve internal folders directly
     # (/storage/<uploads> is NOT blocked - it serves public uploads via public/storage)
     RewriteRule ^(\.git|app|bootstrap|config|database|resources|routes|tests|vendor|node_modules)(/|$) - [F,L,NC]
@@ -43,8 +58,14 @@ ServerSignature Off
 </IfModule>
 
 # ---------------------------------------------------------------------
-#  Compression
+#  Compression (Brotli when the server has mod_brotli, Gzip otherwise)
 # ---------------------------------------------------------------------
+<IfModule mod_brotli.c>
+    AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/xml text/javascript
+    AddOutputFilterByType BROTLI_COMPRESS application/javascript application/x-javascript application/json
+    AddOutputFilterByType BROTLI_COMPRESS application/xml application/rss+xml application/ld+json
+    AddOutputFilterByType BROTLI_COMPRESS image/svg+xml image/x-icon font/ttf font/otf application/vnd.ms-fontobject
+</IfModule>
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml text/javascript
     AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json

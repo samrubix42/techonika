@@ -155,32 +155,32 @@ custom web applications, APIs, and eCommerce solutions. Get a free consultation 
                         gap-8 sm:gap-10 justify-items-center">
 
                     <div class="flex flex-col items-center gap-2">
-                        <img src="{{ asset('images/tech/modern-laravel.png') }}" class="w-10 sm:w-12 mt-2" alt="">
+                        <img width="512" height="512" src="{{ asset('images/tech/modern-laravel.webp') }}" class="w-10 sm:w-12 mt-2" alt="Laravel logo">
                         <span class="text-xs sm:text-sm text-white/70">Laravel</span>
                     </div>
 
                     <div class="flex flex-col items-center gap-2">
-                        <img src="{{ asset('images/tech/Livewire.png') }}" class="w-12 sm:w-14" alt="">
+                        <img width="128" height="128" src="{{ asset('images/tech/Livewire.webp') }}" class="w-12 sm:w-14" alt="Livewire logo">
                         <span class="text-xs sm:text-sm text-white/70">Livewire</span>
                     </div>
 
                     <div class="flex flex-col items-center gap-2">
-                        <img src="{{ asset('images/tech/mysql.png') }}" class="w-12 sm:w-16" alt="">
+                        <img width="800" height="600" src="{{ asset('images/tech/mysql.webp') }}" class="w-12 sm:w-16" alt="MySQL logo">
                         <span class="text-xs sm:text-sm text-white/70">MySQL</span>
                     </div>
 
                     <div class="flex flex-col items-center gap-2">
-                        <img src="{{ asset('images/tech/Tailwind CSS.png') }}" class="w-12 sm:w-14" alt="">
+                        <img width="128" height="128" src="{{ asset('images/tech/Tailwind CSS.webp') }}" class="w-12 sm:w-14" alt="Tailwind CSS logo">
                         <span class="text-xs sm:text-sm text-white/70">Tailwind</span>
                     </div>
 
                     <div class="flex flex-col items-center gap-2">
-                        <img src="{{ asset('images/tech/Alpine.js.png') }}" class="w-12 sm:w-14" alt="">
+                        <img width="512" height="512" src="{{ asset('images/tech/Alpine.js.webp') }}" class="w-12 sm:w-14" alt="Alpine.js logo">
                         <span class="text-xs sm:text-sm text-white/70">Alpine.js</span>
                     </div>
 
                     <div class="flex flex-col items-center gap-2">
-                        <img src="{{ asset('images/tech/redis.png') }}" class="w-12 sm:w-14" alt="">
+                        <img width="800" height="600" src="{{ asset('images/tech/redis.webp') }}" class="w-12 sm:w-14" alt="Redis logo">
                         <span class="text-xs sm:text-sm text-white/70">Redis</span>
                     </div>
 

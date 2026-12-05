@@ -16,26 +16,18 @@
     @endif
 @endsection
 
+@section('breadcrumb')
+    <x-breadcrumb :items="\App\Support\Breadcrumbs::for('case-studies', [['label' => $caseStudy->project_name, 'url' => route('case-study.view', $caseStudy->slug)]])" />
+@endsection
+
 <div class="bg-black text-white">
 
     <!-- ================== HERO ================== -->
-    <section class="relative pt-24 pb-12 overflow-hidden">
+    <section class="relative pt-8 pb-12 overflow-hidden">
         <div class="absolute -top-24 -left-24 w-96 h-96 bg-primary/20 rounded-full blur-3xl"></div>
         <div class="absolute top-20 -right-32 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
 
         <div class="relative max-w-5xl mx-auto px-6 text-center">
-            <!-- Breadcrumb -->
-            <nav class="flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm text-white/45 mb-8">
-                <a href="{{ route('home') }}" class="hover:text-primary transition">Home</a>
-                <i class="ri-arrow-right-s-line"></i>
-                <a href="{{ route('case-studies') }}" class="hover:text-primary transition">Case Studies</a>
-                @if ($caseStudy->category)
-                    <i class="ri-arrow-right-s-line"></i>
-                    <a href="{{ route('case-studies', ['category' => $caseStudy->category->slug]) }}" class="hover:text-primary transition">
-                        {{ $caseStudy->category->title }}
-                    </a>
-                @endif
-            </nav>
 
             @if ($caseStudy->category)
                 <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10
@@ -66,7 +58,7 @@
         <section class="max-w-6xl mx-auto px-6">
             <div class="relative">
                 <div class="absolute -inset-4 bg-primary/10 blur-3xl rounded-[3rem]"></div>
-                <img src="{{ asset('storage/' . $caseStudy->featured_image) }}" alt="{{ $caseStudy->project_name }}"
+                <img src="{{ asset('storage/' . $caseStudy->featured_image) }}" alt="{{ $caseStudy->project_name }}" width="1600" height="900" fetchpriority="high"
                     class="relative w-full rounded-3xl border border-white/10 shadow-2xl shadow-black/60 object-cover aspect-[16/10] sm:aspect-[16/9]">
             </div>
         </section>

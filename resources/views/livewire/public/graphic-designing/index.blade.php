@@ -108,8 +108,8 @@
                             border border-white/15
                             rounded-3xl p-5 shadow-xl">
 
-                    <img
-                        src="{{ asset('images/ui-ux-designer-with-tablet_272430-631.jpg') }}"
+                    <img width="740" height="740"
+                        src="{{ asset('images/ui-ux-designer-with-tablet_272430-631.webp') }}"
                         alt="Graphic Design Illustration"
                         class="w-[260px] sm:w-[320px] lg:w-[360px]
                                object-cover rounded-2xl" />

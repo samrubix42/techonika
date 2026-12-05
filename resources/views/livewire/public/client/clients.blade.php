@@ -43,7 +43,7 @@
                     <div class="w-full flex items-center justify-center transition-all duration-500 hover:scale-110">
                         @if($client->client_img)
                             <img src="{{ Storage::url($client->client_img) }}" 
-                                 alt="Client logo" 
+                                 alt="Techonika client logo" 
                                  class="max-w-full max-h-16 md:max-h-20 object-contain transition-all duration-500">
                         @else
                             <span class="text-white/20 text-xs font-medium uppercase tracking-widest">Client</span>

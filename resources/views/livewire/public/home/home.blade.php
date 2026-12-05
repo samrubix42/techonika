@@ -231,22 +231,22 @@
 
                         <!-- Shopify -->
                         <div class="group hover:-translate-y-1 transition-all duration-500">
-                            <img src="{{ asset('images/patners&reviews/shopify.svg') }}" alt="Shopify" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
+                            <img width="945" height="362" src="{{ asset('images/patners&reviews/shopify.svg') }}" alt="Shopify" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
                         </div>
 
                         <!-- Razorpay -->
                         <div class="group hover:-translate-y-1 transition-all duration-500">
-                            <img src="{{ asset('images/patners&reviews/razorpay.svg') }}" alt="Razorpay" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
+                            <img width="945" height="362" src="{{ asset('images/patners&reviews/razorpay.svg') }}" alt="Razorpay" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
                         </div>
 
                         <!-- PhonePe -->
                         <div class="group hover:-translate-y-1 transition-all duration-500">
-                            <img src="{{ asset('images/patners&reviews/phonepay.svg') }}" alt="PhonePe" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
+                            <img width="945" height="362" src="{{ asset('images/patners&reviews/phonepay.svg') }}" alt="PhonePe" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
                         </div>
 
                         <!-- Cashfree -->
                         <div class="group hover:-translate-y-1 transition-all duration-500">
-                            <img src="{{ asset('images/patners&reviews/cashfree.png') }}" alt="Cashfree" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
+                            <img width="866" height="650" src="{{ asset('images/patners&reviews/cashfree.webp') }}" alt="Cashfree" class="h-10 w-auto md:h-12 object-contain transition duration-500 group-hover:scale-105">
                         </div>
 
                     </div>
@@ -264,7 +264,7 @@
                             <span class="text-xl font-bold text-white">4.9</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <img src="{{ asset('images/patners&reviews/google.webp') }}" alt="Google" class="h-4 w-4 object-contain">
+                            <img width="128" height="128" src="{{ asset('images/patners&reviews/google.webp') }}" alt="Google" class="h-4 w-4 object-contain">
                             <span class="text-[11px] text-white/40 font-medium tracking-wide">Google Review</span>
                         </div>
                     </div>
@@ -278,7 +278,7 @@
                             <span class="text-xl font-bold text-white">4.8</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <img src="{{ asset('images/patners&reviews/facebook.webp') }}" alt="Facebook" class="h-4 w-4 object-contain">
+                            <img width="128" height="128" src="{{ asset('images/patners&reviews/facebook.webp') }}" alt="Facebook" class="h-4 w-4 object-contain">
                             <span class="text-[11px] text-white/40 font-medium tracking-wide">Facebook Review</span>
                         </div>
                     </div>
@@ -318,7 +318,7 @@
                            border border-white/10
                            bg-white/5 backdrop-blur">
 
-                        <img loading="lazy" decoding="async"
+                        <img width="1200" height="1200" loading="lazy" decoding="async"
                             src="{{ asset('images/Revolutionize_Your_Workplace_Office_Digital_Signage_Solutions_for_Modern_Businesses.webp') }}"
                             alt="Digital Solutions"
                             class="w-full h-full object-cover
@@ -466,7 +466,8 @@
 
                             <img loading="lazy" decoding="async"
                                 :src="item.icon"
-                                alt=""
+                                :alt="item.title + ' industry icon'"
+                                width="28" height="28"
                                 class="w-6 h-6 sm:w-7 sm:h-7 object-contain">
                         </div>
 
@@ -582,13 +583,13 @@
                         </button>
 
                         <a
-                            href="{{route('portfolio')}}"
+                            href="{{ route('case-studies') }}"
                             class="inline-flex items-center gap-2
                                px-7 py-3.5 rounded-full
                                border border-white/20
                                text-white text-sm font-medium
                                hover:bg-white hover:text-black transition">
-                            View Our Work
+                            View Our Case Studies
                         </a>
                     </div>
                 </div>
@@ -601,7 +602,7 @@
                            border border-white/10
                            bg-white/5 backdrop-blur">
 
-                        <img loading="lazy" decoding="async"
+                        <img width="740" height="645" loading="lazy" decoding="async"
                             src="{{ asset('images/men-teamwork-with-gears-induatry-bulb-idea_24877-54770.webp') }}"
                             alt="Best Web Design Company in Noida"
                             class="w-full h-full object-cover
@@ -662,7 +663,7 @@
                    group-hover:bg-white/20
                    transition-all duration-300">
 
-                        <img loading="lazy" decoding="async" src="{{ asset('images/tech/shopify.webp') }}"
+                        <img width="171" height="128" loading="lazy" decoding="async" src="{{ asset('images/tech/shopify.webp') }}"
                             alt="Shopify"
                             class="w-6 h-6 object-contain">
                     </span>
@@ -681,7 +682,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="React" loading="lazy" decoding="async" src="{{ asset('images/tech/react.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="171" height="128" alt="React" loading="lazy" decoding="async" src="{{ asset('images/tech/react.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>React Development</span>
                 </a>
@@ -695,7 +696,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="PHP" loading="lazy" decoding="async" src="{{ asset('images/tech/php.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="171" height="128" alt="PHP" loading="lazy" decoding="async" src="{{ asset('images/tech/php.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>PHP Development</span>
                 </a>
@@ -709,7 +710,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="Magento" loading="lazy" decoding="async" src="{{ asset('images/tech/magento.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="171" height="128" alt="Magento" loading="lazy" decoding="async" src="{{ asset('images/tech/magento.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>Magento Development</span>
                 </a>
@@ -723,7 +724,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="Laravel" loading="lazy" decoding="async" src="{{ asset('images/tech/laravel.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="128" height="128" alt="Laravel" loading="lazy" decoding="async" src="{{ asset('images/tech/laravel.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>Laravel Development</span>
                 </a>
@@ -737,7 +738,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="CodeIgniter" loading="lazy" decoding="async" src="{{ asset('images/tech/codeigniter.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="171" height="128" alt="CodeIgniter" loading="lazy" decoding="async" src="{{ asset('images/tech/codeigniter.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>CodeIgniter Development</span>
                 </a>
@@ -751,7 +752,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="Node.js" loading="lazy" decoding="async" src="{{ asset('images/tech/nodejs.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="171" height="128" alt="Node.js" loading="lazy" decoding="async" src="{{ asset('images/tech/nodejs.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>MERN Development</span>
                 </a>
@@ -765,7 +766,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="React Native" loading="lazy" decoding="async" src="{{ asset('images/tech/native.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="125" height="128" alt="React Native" loading="lazy" decoding="async" src="{{ asset('images/tech/native.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>Mobile App Development</span>
                 </a>
@@ -779,7 +780,7 @@
                hover:bg-primary hover:text-black hover:border-primary transition-all">
                     <span class="flex items-center justify-center w-10 h-10 sm:w-9 sm:h-9 rounded-full
                      bg-white/10 border border-white/20 group-hover:bg-white/20 transition">
-                        <img alt="WordPress" loading="lazy" decoding="async" src="{{ asset('images/tech/wordpress.webp') }}" class="w-6 h-6 object-contain">
+                        <img width="171" height="128" alt="WordPress" loading="lazy" decoding="async" src="{{ asset('images/tech/wordpress.webp') }}" class="w-6 h-6 object-contain">
                     </span>
                     <span>WordPress Development</span>
                 </a>
@@ -979,7 +980,7 @@
                            border border-white/10
                            bg-white/5 backdrop-blur">
 
-                        <img loading="lazy" decoding="async"
+                        <img width="740" height="493" loading="lazy" decoding="async"
                             src="{{ asset('images/illustration-man-analyzing-seo_1150725-942.webp') }}"
                             alt="Best SEO Company in Noida"
                             class="w-full h-full object-cover
@@ -1223,7 +1224,7 @@
                         Every page is crafted to build trust, improve clarity, and offer a comfortable browsing experience
                         across all devices.
                     </p>
-                    <a href="{{ route('webdesigning') }}" class="text-primary font-medium hover:underline">Read More →</a>
+                    <a href="{{ route('webdesigning') }}" class="text-primary font-medium hover:underline">Explore Website Design Services →</a>
                 </div>
 
                 <!-- Graphic Design -->
@@ -1238,7 +1239,7 @@
                         marketing graphics, we design with balance, readability, and purpose in mind.​
                         Colors, typography, and visuals are chosen carefully so your message feels clear, professional, and
                         easy to connect with. </p>
-                    <a href="{{ route('graphicdesigning') }}" class="text-primary font-medium hover:underline">Read More →</a>
+                    <a href="{{ route('graphicdesigning') }}" class="text-primary font-medium hover:underline">Explore Graphic Design Services →</a>
                 </div>
 
                 <!-- Web Development -->
@@ -1253,7 +1254,7 @@
                         devices.
                         We build websites that are easy to manage and ready to grow with your business. Our work stays
                         clear, stable, and reliable so you can focus on serving your customers. </p>
-                    <a href="{{ route('webdevelopment') }}" class="text-primary font-medium hover:underline">Read More →</a>
+                    <a href="{{ route('webdevelopment') }}" class="text-primary font-medium hover:underline">Explore Web Development Services →</a>
                 </div>
 
                 <!-- Digital Marketing -->
@@ -1267,7 +1268,7 @@
                         you reach the right audience in a clear and steady way.
                         We plan and manage marketing activities that support real growth. Every step stays focused on your
                         goals and helps you build long-term connections with people. </p>
-                    <a href="{{ route('digital-marketing') }}" class="text-primary font-medium hover:underline">Read More →</a>
+                    <a href="{{ route('digital-marketing') }}" class="text-primary font-medium hover:underline">Explore Digital Marketing Services →</a>
                 </div>
 
                 <!-- Ecommerce -->
@@ -1281,7 +1282,7 @@
                         your business stay clear, consistent, and trustworthy across all digital platforms.
                         We support your brand message, visuals, and presence so people feel familiar and confident when
                         they see your business. </p>
-                    <a href="#" class="text-primary font-medium hover:underline">Read More →</a>
+                    <a href="{{ route('ecommerce-web-design') }}" class="text-primary font-medium hover:underline">Explore E-commerce Website Design →</a>
                 </div>
 
                 <!-- Mobile App -->
@@ -1295,7 +1296,7 @@
                         and easy to use.
                         We build apps that work well every day and stay ready for future updates. This helps you serve users
                         better as needs change. </p>
-                    <a href="{{ route('mobileappdevelopment') }}" class="text-primary font-medium hover:underline">Read More →</a>
+                    <a href="{{ route('mobileappdevelopment') }}" class="text-primary font-medium hover:underline">Explore Mobile App Development →</a>
                 </div>
                 <div class="bg-white/10 backdrop-blur-md border border-white/20
             rounded-xl p-6 flex flex-col gap-4 shadow-lg
@@ -1318,8 +1319,8 @@
                         and content strategy to improve visibility and long-term search performance.
                     </p>
 
-                    <a href="#seo-services" class="text-primary font-medium hover:underline">
-                        Read More →
+                    <a href="{{ route('search-engine-optimization') }}" class="text-primary font-medium hover:underline">
+                        Explore SEO Services →
                     </a>
                 </div>
 
@@ -1345,7 +1346,7 @@
                     </p>
 
                     <a href="{{ route('branding') }}" class="text-primary font-medium hover:underline">
-                        Read More →
+                        Explore Online Branding Services →
                     </a>
                 </div>
                 <div class="bg-white/10 backdrop-blur-md border border-white/20
@@ -1368,8 +1369,8 @@
                         long-term relationships instead of short-term attention.
                     </p>
 
-                    <a href="#" class="text-primary font-medium hover:underline">
-                        Read More →
+                    <a href="{{ route('smm-service') }}" class="text-primary font-medium hover:underline">
+                        Explore Social Media Marketing →
                     </a>
                 </div>
 
@@ -1377,10 +1378,13 @@
             </div>
 
             <!-- CTA -->
-            <div class="mt-14 text-center relative z-10">
+            <div class="mt-14 flex flex-wrap justify-center gap-4 relative z-10">
                 <button @click="$dispatch('open-modal', { to: 'contact' })" class="bg-primary text-black px-8 py-3 rounded-lg font-semibold shadow-lg hover:opacity-90 transition">
                     Book Your Call
                 </button>
+                <a href="{{ route('case-studies') }}" class="px-8 py-3 rounded-lg border border-white/20 text-white font-semibold hover:bg-white hover:text-black transition">
+                    See Our Client Case Studies
+                </a>
             </div>
 
         </section>
@@ -1458,7 +1462,7 @@
 
                 <div class="flex justify-center">
                     <div class="relative">
-                        <img loading="lazy" decoding="async" class="object-cover rounded-full" src="{{asset('images/whychooseus.webp')}}" alt="">
+                        <img width="740" height="493" loading="lazy" decoding="async" class="object-cover rounded-full" src="{{asset('images/whychooseus.webp')}}" alt="Why choose Techonika for web development and digital marketing">
                     </div>
                 </div>
 
@@ -1558,32 +1562,32 @@
                 <!-- DIGITAL MARKETING -->
                 <div x-show="tab==='digital'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <a wire:navigate href="{{ route('content-writing') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/creative-writing.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/creative-writing.webp')}}" alt="Content writing and marketing icon">
                         <span>Content Writing & Marketing
                         </span>
                     </a>
                     <a wire:navigate href="{{ route('digital-marketing') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/performance.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/performance.webp')}}" alt="Performance marketing icon">
                         <span>Performance Marketing
                         </span>
                     </a>
                     <a wire:navigate href="{{ route('ppc-services') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/pay-per-click.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/pay-per-click.webp')}}" alt="PPC advertising icon">
                         <span>PPC
                         </span>
                     </a>
                     <a wire:navigate href="{{ route('search-engine-optimization') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/search-engine-optimization.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/search-engine-optimization.webp')}}" alt="Search engine optimization icon">
                         <span>SEO (E-commerce, Local)
                         </span>
                     </a>
                     <a wire:navigate href="{{ route('smm-service') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/social-media.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/social-media.webp')}}" alt="Social media marketing icon">
                         <span>Social Media Marketing
                         </span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/artificial-intelligence.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/artificial-intelligence.webp')}}" alt="AEO and GEO services icon">
                         <span>AEO / GEO Services
                         </span>
                     </div>
@@ -1593,43 +1597,43 @@
                 <!-- FULL STACK -->
                 <div x-show="tab==='fullstack'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <div class="bg-zinc-600/50 rounded-3xl flex items-center gap-4  text-white px-4 py-3">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/Django.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/Django.webp')}}" alt="Django logo">
                         <span>Django</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white flex items-center gap-4 px-4 py-3">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/mean_logo.svg')}}" alt="">
+                        <img width="259" height="259" loading="lazy" decoding="async" class="w-auto h-10 " src="{{asset('images/icons/mean_logo.svg')}}" alt="MEAN stack logo">
                         <span>MEAN Stack</span>
                     </div>
                     <a wire:navigate href="{{ route('mern-development') }}" class="bg-zinc-600/50 rounded-3xl text-white flex items-center gap-4 px-4 py-3 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-10 rounded-full" src="{{asset('images/icons/mern.webp')}}" alt="">
+                        <img width="129" height="128" loading="lazy" decoding="async" class="w-auto h-10 rounded-full" src="{{asset('images/icons/mern.webp')}}" alt="MERN stack logo">
                         <span>MERN Stack</span>
                     </a>
                     <a wire:navigate href="{{ route('laravel-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/laravel.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/laravel.webp')}}" alt="Laravel logo">
                         <span>Laravel</span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Livewire.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Livewire.webp')}}" alt="Livewire logo">
                         <span>Livewire</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Next.js.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Next.js.webp')}}" alt="Next.js logo">
                         <span>Next.js</span>
                     </div>
                     <a wire:navigate href="{{ route('angular-web-design') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/angular.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/angular.webp')}}" alt="Angular logo">
                         <span>Angular</span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/TypeScript.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/TypeScript.webp')}}" alt="TypeScript logo">
                         <span>TypeScript</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/python.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/python.webp')}}" alt="Python logo">
                         <span>Python</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/langchain.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/langchain.webp')}}" alt="LangChain logo">
                         <span>LangChain(AI)</span>
                     </div>
                 </div>
@@ -1637,32 +1641,32 @@
                 <!-- BACKEND & FRONTEND -->
                 <div x-show="tab==='backend'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/nodejs.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/nodejs.webp')}}" alt="Node.js logo">
                         <span>Node.js</span>
                     </div>
                     <a wire:navigate href="{{ route('php-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/php.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/php.webp')}}" alt="PHP logo">
                         <span>PHP</span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/GraphQL.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/GraphQL.webp')}}" alt="GraphQL logo">
                         <span>GraphQL</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Express.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Express.webp')}}" alt="Express.js logo">
                         <span>Rest API</span>
 
                     </div>
                     <a wire:navigate href="{{ route('reactjs-web-design') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/react.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/react.webp')}}" alt="React logo">
                         <span>React.js</span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Tailwind CSS.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Tailwind CSS.webp')}}" alt="Tailwind CSS logo">
                         <span>Tailwind CSS</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/html.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/html.webp')}}" alt="HTML5 logo">
                         <span>HTML/CSS</span>
                     </div>
 
@@ -1671,20 +1675,20 @@
                 <!-- ECOMMERCE -->
                 <div x-show="tab==='ecommerce'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <a wire:navigate href="{{ route('shopify-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/shopify.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/shopify.webp')}}" alt="Shopify logo">
                         <span>Shopify</span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Drupal.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Drupal.webp')}}" alt="Drupal logo">
                         <span>Drupal</span>
                     </div>
                     <a wire:navigate href="{{ route('woo-commerce-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/woocommerce.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/woocommerce.webp')}}" alt="WooCommerce logo">
                         <span>WooCommerce</span>
                     </a>
 
                     <a wire:navigate href="{{ route('wordpress-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/wordpress.webp')}}" alt="">
+                        <img width="171" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/wordpress.webp')}}" alt="WordPress logo">
                         <span>WordPress</span>
                     </a>
 
@@ -1693,23 +1697,23 @@
                 <!-- MOBILE -->
                 <div x-show="tab==='mobile'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <a wire:navigate href="{{ route('react-native-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/native.webp')}}" alt="">
+                        <img width="125" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/native.webp')}}" alt="React Native logo">
                         <span>React Native</span>
                     </a>
                     <a wire:navigate href="{{ route('flutter-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Flutter.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Flutter.webp')}}" alt="Flutter logo">
                         <span>Flutter</span>
                     </a>
                     <a wire:navigate href="{{ route('android-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Android.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Android.webp')}}" alt="Android logo">
                         <span>Android</span>
                     </a>
                     <a wire:navigate href="{{ route('ios-development') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/ios.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/ios.webp')}}" alt="iOS logo">
                         <span>iOS</span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/kotlin.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/kotlin.webp')}}" alt="Kotlin logo">
                         <span>Kotlin</span>
                     </div>
                 </div>
@@ -1717,20 +1721,20 @@
                 <!-- DEVOPS -->
                 <div x-show="tab==='devops'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/AWS.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/AWS.webp')}}" alt="AWS logo">
                         <span>AWS</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Azure.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Azure.webp')}}" alt="Azure logo">
                         <span>Azure</span>
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Docker.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/Docker.webp')}}" alt="Docker logo">
                         <span>Docker</span>
                     </div>
 
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/NGINX.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/tech/NGINX.webp')}}" alt="NGINX logo">
                         <span>NGNIX</span>
                     </div>
 
@@ -1739,39 +1743,39 @@
                 <!-- Branding -->
                 <div x-show="tab==='branding'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <a wire:navigate href="{{ route('logo-designing') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/illustrator.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/illustrator.webp')}}" alt="Logo design icon">
                         <span>Logo Design
                         </span>
 
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9 mt-2" src="{{asset('images/icons/branding.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9 mt-2" src="{{asset('images/icons/branding.webp')}}" alt="Brand identity icon">
                         <span>Brand Identity
                         </span>
                     </div>
                     <a wire:navigate href="{{ route('visit-card-designing') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/card.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/card.webp')}}" alt="Visiting card design icon">
                         <span>Visiting Card Design
                         </span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/note.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/note.webp')}}" alt="Letterhead design icon">
                         <span>Letterhead Design
                         </span>
                     </div>
                     <a wire:navigate href="{{ route('company-profile-designing') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/solution.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/solution.webp')}}" alt="Company profile design icon">
                         <span>Company Profile Design
                         </span>
                     </a>
 
                     <a wire:navigate href="{{ route('package-designing') }}" class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4 border border-white/10 hover:border-primary/40 hover:bg-white/5 transition">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/product-design.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/product-design.webp')}}" alt="Packaging design icon">
                         <span>Packaging Design
                         </span>
                     </a>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/cloth.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/cloth.webp')}}" alt="Banner and poster design icon">
                         <span>Banner/Poster Design
                         </span>
                     </div>
@@ -1780,13 +1784,13 @@
                 </div>
                 <div x-show="tab==='testing'" x-transition class="grid sm:grid-cols-2 gap-6">
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/hand.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9" src="{{asset('images/icons/hand.webp')}}" alt="Manual testing icon">
                         <span>Manual Testing
                         </span>
 
                     </div>
                     <div class="bg-zinc-600/50 rounded-3xl text-white px-4 py-3 flex items-center gap-4">
-                        <img loading="lazy" decoding="async" class="w-auto h-9 mt-2" src="{{asset('images/icons/effective.webp')}}" alt="">
+                        <img width="128" height="128" loading="lazy" decoding="async" class="w-auto h-9 mt-2" src="{{asset('images/icons/effective.webp')}}" alt="Automation testing icon">
                         <span>Automation Testing
                         </span>
                     </div>
@@ -1868,7 +1872,7 @@
                            border border-white/10
                            bg-white/5 backdrop-blur">
 
-                        <img loading="lazy" decoding="async"
+                        <img width="740" height="740" loading="lazy" decoding="async"
                             src="{{asset('images/vector-business-success-growth-green-arrow-chart_1005794-6310.webp')}}"
                             alt="Business Growth & Digital Success"
                             class="w-full h-full object-cover
@@ -1925,11 +1929,11 @@
                             <!-- Logos -->
                             <template x-for="i in 2">
                                 <div class="flex gap-16">
-                                    <img loading="lazy" decoding="async" src="/clients/6.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/7.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/8.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/9.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/10.jpg" class="client-logo" alt="">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
                                 </div>
                             </template>
                         </div>
@@ -1946,11 +1950,11 @@
 
                             <template x-for="i in 2">
                                 <div class="flex gap-16">
-                                    <img loading="lazy" decoding="async" src="/clients/11.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/12.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/13.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/14.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/6.jpg" class="client-logo" alt="">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/12.webp" class="client-logo" alt="Basketierz logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/13.webp" class="client-logo" alt="BrandbaaZaaaXtion logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/14.webp" class="client-logo" alt="Brij Honey Laboratory logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
                                 </div>
                             </template>
                         </div>
@@ -1967,11 +1971,11 @@
 
                             <template x-for="i in 2">
                                 <div class="flex gap-16">
-                                    <img loading="lazy" decoding="async" src="/clients/7.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/8.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/9.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/10.jpg" class="client-logo" alt="">
-                                    <img loading="lazy" decoding="async" src="/clients/11.jpg" class="client-logo" alt="">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
+                                    <img width="300" height="150" loading="lazy" decoding="async" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
                                 </div>
                             </template>
                         </div>
@@ -2551,7 +2555,7 @@
                         <!-- Glow -->
                         <div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full"></div>
 
-                        <img loading="lazy" decoding="async"
+                        <img width="1000" height="667" loading="lazy" decoding="async"
                             src="{{ asset('images/2150938426.webp') }}"
                             alt="Commitment to quality"
                             class="relative rounded-3xl border border-white/10
@@ -2576,7 +2580,7 @@
                     <div class="relative">
                         <div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full"></div>
 
-                        <img loading="lazy" decoding="async"
+                        <img width="3476" height="2000" loading="lazy" decoding="async"
                             src="{{ asset('images/growth.svg') }}"
                             alt="Let us grow together"
                             class="relative rounded-3xl border border-white/10

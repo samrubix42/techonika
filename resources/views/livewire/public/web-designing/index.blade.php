@@ -100,8 +100,8 @@ professional web designers noida, custom website design noida">
                 <!-- RIGHT IMAGE -->
                 <div class="relative">
                     <div class="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
-                        <img
-                            src="{{asset('images/technology-hologram-indoors_23-2151833348.jpg')}}"
+                        <img width="740" height="422"
+                            src="{{asset('images/technology-hologram-indoors_23-2151833348.webp')}}"
                             alt="Website Design Services in Noida"
                             class="w-full h-full object-cover">
                     </div>
@@ -1029,8 +1029,8 @@ professional web designers noida, custom website design noida">
                     border border-white/10">
 
                         <!-- Replace image path -->
-                        <img
-                            src="{{asset('images/business-merger-concept-flat-composition-with-laptop-icons-documents-chat-bubbles-people-key-vector-illustration_98292-8980.jpg')}}"
+                        <img width="740" height="493"
+                            src="{{asset('images/business-merger-concept-flat-composition-with-laptop-icons-documents-chat-bubbles-people-key-vector-illustration_98292-8980.webp')}}"
                             alt="Local website designing company in Noida"
                             class="w-full h-full object-cover">
 
@@ -1068,8 +1068,8 @@ professional web designers noida, custom website design noida">
                     border border-white/10">
 
                         <!-- Replace image path -->
-                        <img
-                            src="{{asset('images/visual-teenager-reading-book-mobile-phone-educate-learing-online-concept-design-isometric-illustration_1150-37270.jpg')}}"
+                        <img width="740" height="643"
+                            src="{{asset('images/visual-teenager-reading-book-mobile-phone-educate-learing-online-concept-design-isometric-illustration_1150-37270.webp')}}"
                             alt="Why businesses choose Techonika web design company"
                             class="w-full h-full object-cover">
 
@@ -1208,11 +1208,11 @@ professional web designers noida, custom website design noida">
                         <!-- Logos -->
                         <template x-for="i in 2">
                             <div class="flex gap-16">
-                                <img src="/clients/6.jpg" class="client-logo" alt="">
-                                <img src="/clients/7.jpg" class="client-logo" alt="">
-                                <img src="/clients/8.jpg" class="client-logo" alt="">
-                                <img src="/clients/9.jpg" class="client-logo" alt="">
-                                <img src="/clients/10.jpg" class="client-logo" alt="">
+                                <img width="300" height="150" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
+                                <img width="300" height="150" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                <img width="300" height="150" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                <img width="300" height="150" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                <img width="300" height="150" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
                             </div>
                         </template>
                     </div>
@@ -1229,11 +1229,11 @@ professional web designers noida, custom website design noida">
 
                         <template x-for="i in 2">
                             <div class="flex gap-16">
-                                <img src="/clients/11.jpg" class="client-logo" alt="">
-                                <img src="/clients/12.jpg" class="client-logo" alt="">
-                                <img src="/clients/13.jpg" class="client-logo" alt="">
-                                <img src="/clients/14.jpg" class="client-logo" alt="">
-                                <img src="/clients/6.jpg" class="client-logo" alt="">
+                                <img width="300" height="150" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
+                                <img width="300" height="150" src="/clients/12.webp" class="client-logo" alt="Basketierz logo">
+                                <img width="300" height="150" src="/clients/13.webp" class="client-logo" alt="BrandbaaZaaaXtion logo">
+                                <img width="300" height="150" src="/clients/14.webp" class="client-logo" alt="Brij Honey Laboratory logo">
+                                <img width="300" height="150" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
                             </div>
                         </template>
                     </div>
@@ -1250,11 +1250,11 @@ professional web designers noida, custom website design noida">
 
                         <template x-for="i in 2">
                             <div class="flex gap-16">
-                                <img src="/clients/7.jpg" class="client-logo" alt="">
-                                <img src="/clients/8.jpg" class="client-logo" alt="">
-                                <img src="/clients/9.jpg" class="client-logo" alt="">
-                                <img src="/clients/10.jpg" class="client-logo" alt="">
-                                <img src="/clients/11.jpg" class="client-logo" alt="">
+                                <img width="300" height="150" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                <img width="300" height="150" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                <img width="300" height="150" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                <img width="300" height="150" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
+                                <img width="300" height="150" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
                             </div>
                         </template>
                     </div>

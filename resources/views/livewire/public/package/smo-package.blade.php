@@ -554,11 +554,11 @@
                             <!-- Logos -->
                             <template x-for="i in 2">
                                 <div class="flex gap-16">
-                                    <img src="/clients/6.jpg" class="client-logo" alt="">
-                                    <img src="/clients/7.jpg" class="client-logo" alt="">
-                                    <img src="/clients/8.jpg" class="client-logo" alt="">
-                                    <img src="/clients/9.jpg" class="client-logo" alt="">
-                                    <img src="/clients/10.jpg" class="client-logo" alt="">
+                                    <img width="300" height="150" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
+                                    <img width="300" height="150" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                    <img width="300" height="150" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                    <img width="300" height="150" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                    <img width="300" height="150" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
                                 </div>
                             </template>
                         </div>
@@ -575,11 +575,11 @@
 
                             <template x-for="i in 2">
                                 <div class="flex gap-16">
-                                    <img src="/clients/11.jpg" class="client-logo" alt="">
-                                    <img src="/clients/12.jpg" class="client-logo" alt="">
-                                    <img src="/clients/13.jpg" class="client-logo" alt="">
-                                    <img src="/clients/14.jpg" class="client-logo" alt="">
-                                    <img src="/clients/6.jpg" class="client-logo" alt="">
+                                    <img width="300" height="150" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
+                                    <img width="300" height="150" src="/clients/12.webp" class="client-logo" alt="Basketierz logo">
+                                    <img width="300" height="150" src="/clients/13.webp" class="client-logo" alt="BrandbaaZaaaXtion logo">
+                                    <img width="300" height="150" src="/clients/14.webp" class="client-logo" alt="Brij Honey Laboratory logo">
+                                    <img width="300" height="150" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
                                 </div>
                             </template>
                         </div>
@@ -596,11 +596,11 @@
 
                             <template x-for="i in 2">
                                 <div class="flex gap-16">
-                                    <img src="/clients/7.jpg" class="client-logo" alt="">
-                                    <img src="/clients/8.jpg" class="client-logo" alt="">
-                                    <img src="/clients/9.jpg" class="client-logo" alt="">
-                                    <img src="/clients/10.jpg" class="client-logo" alt="">
-                                    <img src="/clients/11.jpg" class="client-logo" alt="">
+                                    <img width="300" height="150" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                    <img width="300" height="150" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                    <img width="300" height="150" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                    <img width="300" height="150" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
+                                    <img width="300" height="150" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
                                 </div>
                             </template>
                         </div>

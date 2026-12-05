@@ -438,8 +438,8 @@
 
                         <!-- IMAGE -->
                         <div class="mt-12 relative rounded-2xl overflow-hidden border border-white/10">
-                            <img
-                                src="{{ asset('images/seo-analytics-team-concept-illustration_114360-9255.jpg') }}"
+                            <img width="626" height="417"
+                                src="{{ asset('images/seo-analytics-team-concept-illustration_114360-9255.webp') }}"
                                 alt="SEO analytics and optimization process"
                                 class="w-full h-full object-cover opacity-95">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/45 to-transparent"></div>
@@ -582,8 +582,8 @@
 
                         <!-- IMAGE -->
                         <div class="mb-8 relative overflow-hidden rounded-2xl border border-white/10">
-                            <img
-                                src="{{ asset('images/ppc-specialist-pay-per-click-manager-contextual-advertsing-targeting_277904-14744.jpg') }}"
+                            <img width="626" height="626"
+                                src="{{ asset('images/ppc-specialist-pay-per-click-manager-contextual-advertsing-targeting_277904-14744.webp') }}"
                                 alt="PPC campaign analytics and performance marketing"
                                 class="w-full object-cover opacity-95">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
@@ -628,8 +628,8 @@
 
                         <!-- IMAGE -->
                         <div class="mb-8 relative overflow-hidden rounded-2xl border border-white/10">
-                            <img
-                                src="{{ asset('images/collaborating-develop-startup-business_18660-3166.jpg') }}"
+                            <img width="740" height="616"
+                                src="{{ asset('images/collaborating-develop-startup-business_18660-3166.webp') }}"
                                 alt="Social media, content marketing and growth analytics"
                                 class="w-full h-full object-cover opacity-95">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
@@ -1398,8 +1398,8 @@
                 <div class="relative order-1 lg:order-none">
                     <div class="rounded-3xl overflow-hidden
                           backdrop-blur-sm">
-                        <img
-                            src="{{ asset('images/prototyping-process-concept-illustration_114360-7588.jpg') }}"
+                        <img width="626" height="626"
+                            src="{{ asset('images/prototyping-process-concept-illustration_114360-7588.webp') }}"
                             alt="How people find businesses online"
                             class="w-auto h-full object-contain
                                aspect-[2/3] sm:aspect-[16/11]" />

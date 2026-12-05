@@ -458,7 +458,8 @@ py-20 sm:py-28 lg:py-32 border-b border-white/10">
 
                 <div class="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
                     <img
-                        src="/images/brand-building-business-marketing-words-typography-concept_21336-10502.jpg"
+                        src="{{ asset('images/brand-building-business-marketing-words-typography-concept_21336-10502.webp') }}"
+                        width="626" height="470" fetchpriority="high"
                         alt="Trusted branding agency in Noida"
                         class="w-full h-full object-cover">
 
@@ -695,8 +696,8 @@ py-20 sm:py-28 lg:py-32 border-b border-white/10">
                 <div class="relative rounded-2xl overflow-hidden
                 border border-white/10 bg-white/[0.04]">
 
-                    <img
-                        src="{{ asset('images/flat-tiny-people-innovation-concept-business-partner-generating-idea-projects_513217-80.jpg') }}"
+                    <img width="740" height="493"
+                        src="{{ asset('images/flat-tiny-people-innovation-concept-business-partner-generating-idea-projects_513217-80.webp') }}"
                         alt="Branding project success and collaboration"
                         class="w-full h-full object-cover opacity-90">
 
@@ -909,8 +910,8 @@ py-20 sm:py-28 lg:py-32 border-b border-white/10">
                 w-64 h-64 bg-primary/20 blur-[180px] rounded-full -z-10"></div>
 
                 <div class="rounded-2xl overflow-hidden border border-white/10">
-                    <img
-                        src="{{asset('images/hand-drawn-rebranding-illustration_23-2149538413.jpg')}}"
+                    <img width="740" height="740"
+                        src="{{asset('images/hand-drawn-rebranding-illustration_23-2149538413.webp')}}"
                         alt="Techonika Branding Philosophy"
                         class="w-full h-[360px] object-cover">
                 </div>
@@ -963,11 +964,11 @@ py-20 sm:py-28 lg:py-32 border-b border-white/10">
                         <!-- Logos -->
                         <template x-for="i in 2">
                             <div class="flex gap-16">
-                                <img src="/clients/6.jpg" class="client-logo" alt="">
-                                <img src="/clients/7.jpg" class="client-logo" alt="">
-                                <img src="/clients/8.jpg" class="client-logo" alt="">
-                                <img src="/clients/9.jpg" class="client-logo" alt="">
-                                <img src="/clients/10.jpg" class="client-logo" alt="">
+                                <img width="300" height="150" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
+                                <img width="300" height="150" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                <img width="300" height="150" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                <img width="300" height="150" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                <img width="300" height="150" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
                             </div>
                         </template>
                     </div>
@@ -984,11 +985,11 @@ py-20 sm:py-28 lg:py-32 border-b border-white/10">
 
                         <template x-for="i in 2">
                             <div class="flex gap-16">
-                                <img src="/clients/11.jpg" class="client-logo" alt="">
-                                <img src="/clients/12.jpg" class="client-logo" alt="">
-                                <img src="/clients/13.jpg" class="client-logo" alt="">
-                                <img src="/clients/14.jpg" class="client-logo" alt="">
-                                <img src="/clients/6.jpg" class="client-logo" alt="">
+                                <img width="300" height="150" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
+                                <img width="300" height="150" src="/clients/12.webp" class="client-logo" alt="Basketierz logo">
+                                <img width="300" height="150" src="/clients/13.webp" class="client-logo" alt="BrandbaaZaaaXtion logo">
+                                <img width="300" height="150" src="/clients/14.webp" class="client-logo" alt="Brij Honey Laboratory logo">
+                                <img width="300" height="150" src="/clients/6.webp" class="client-logo" alt="AppleExperts logo">
                             </div>
                         </template>
                     </div>
@@ -1005,11 +1006,11 @@ py-20 sm:py-28 lg:py-32 border-b border-white/10">
 
                         <template x-for="i in 2">
                             <div class="flex gap-16">
-                                <img src="/clients/7.jpg" class="client-logo" alt="">
-                                <img src="/clients/8.jpg" class="client-logo" alt="">
-                                <img src="/clients/9.jpg" class="client-logo" alt="">
-                                <img src="/clients/10.jpg" class="client-logo" alt="">
-                                <img src="/clients/11.jpg" class="client-logo" alt="">
+                                <img width="300" height="150" src="/clients/7.webp" class="client-logo" alt="Aidinfos Private Limited logo">
+                                <img width="300" height="150" src="/clients/8.webp" class="client-logo" alt="Apple Device Repair logo">
+                                <img width="300" height="150" src="/clients/9.webp" class="client-logo" alt="Archeo logo">
+                                <img width="300" height="150" src="/clients/10.webp" class="client-logo" alt="AR Finance Room logo">
+                                <img width="300" height="150" src="/clients/11.webp" class="client-logo" alt="Asian Salon logo">
                             </div>
                         </template>
                     </div>

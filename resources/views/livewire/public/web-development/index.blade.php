@@ -380,7 +380,7 @@
                 <!-- Website Development -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/html.png') }}" alt="Website Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/html.webp') }}" alt="Website Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Website Development</h3>
@@ -396,7 +396,7 @@
                 <!-- Ecommerce Development -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/woocommerce.png') }}" alt="Ecommerce Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/woocommerce.webp') }}" alt="Ecommerce Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Ecommerce Development</h3>
@@ -412,7 +412,7 @@
                 <!-- PHP Development -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/php.png') }}" alt="PHP Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/php.webp') }}" alt="PHP Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">PHP Development</h3>
@@ -428,7 +428,7 @@
                 <!-- WordPress -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/wordpress.png') }}" alt="WordPress Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/wordpress.webp') }}" alt="WordPress Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">WordPress Development</h3>
@@ -444,7 +444,7 @@
                 <!-- Magento -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/magento.png') }}" alt="Magento Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/magento.webp') }}" alt="Magento Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Magento Development</h3>
@@ -458,7 +458,7 @@
                 </div>
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/nodejs.png') }}" alt="MERN Stack Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/nodejs.webp') }}" alt="MERN Stack Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
 
@@ -476,7 +476,7 @@
 
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/wix.jpg') }}" alt="Magento Development"
+                        <img width="285" height="177" src="{{ asset('images/tech/wix.webp') }}" alt="Magento Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Wix Development</h3>
@@ -490,7 +490,7 @@
                 </div>
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/codeigniter.png') }}" alt="Magento Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/codeigniter.webp') }}" alt="Magento Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Codeigniter Development</h3>
@@ -506,7 +506,7 @@
                 <!-- Shopify -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/shopify.png') }}" alt="Shopify Development"
+                        <img width="171" height="128" src="{{ asset('images/tech/shopify.webp') }}" alt="Shopify Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Shopify Development</h3>
@@ -520,7 +520,7 @@
                 </div>
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/symfonypng.png') }}" alt="Symfony Development"
+                        <img width="800" height="600" src="{{ asset('images/tech/symfonypng.webp') }}" alt="Symfony Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Symfony Development</h3>
@@ -536,7 +536,7 @@
                 <!-- Laravel -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/laravel.png') }}" alt="Laravel Development"
+                        <img width="128" height="128" src="{{ asset('images/tech/laravel.webp') }}" alt="Laravel Development"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Laravel Development</h3>
@@ -552,7 +552,7 @@
                 <!-- Frameworks -->
                 <div class="bg-white/5 border border-white/15 rounded-2xl p-7 hover:border-primary transition group">
                     <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 mb-5 group-hover:bg-white/15 transition">
-                        <img src="{{ asset('images/tech/yii.png') }}" alt="Symfony Yii CakePHP"
+                        <img width="202" height="249" src="{{ asset('images/tech/yii.webp') }}" alt="Symfony Yii CakePHP"
                             class="max-h-7 w-auto object-contain opacity-90 group-hover:opacity-100 transition">
                     </div>
                     <h3 class="text-lg font-semibold mb-3">Yii Development</h3>
@@ -1420,38 +1420,38 @@
                     @mouseleave="pause = false">
 
                     <!-- LOGOS (FIRST SET) -->
-                    <img src="{{ asset('images/tech/html.png') }}" class="tech-logo" alt="HTML">
-                    <img src="{{ asset('images/tech/css.png') }}" class="tech-logo" alt="CSS">
-                    <img src="{{ asset('images/tech/javascript.png') }}" class="tech-logo" alt="JavaScript">
-                    <img src="{{ asset('images/tech/react.png') }}" class="tech-logo" alt="React">
-                    <img src="{{ asset('images/tech/angular.png') }}" class="tech-logo" alt="Angular">
-                    <img src="{{ asset('images/tech/php.png') }}" class="tech-logo" alt="PHP">
-                    <img src="{{ asset('images/tech/python.png') }}" class="tech-logo" alt="Python">
-                    <img src="{{ asset('images/tech/nodejs.png') }}" class="tech-logo" alt="Node.js">
-                    <img src="{{ asset('images/tech/laravel.png') }}" class="tech-logo" alt="Laravel">
-                    <img src="{{ asset('images/tech/wordpress.png') }}" class="tech-logo" alt="WordPress">
-                    <img src="{{ asset('images/tech/shopify.png') }}" class="tech-logo" alt="Shopify">
-                    <img src="{{ asset('images/tech/mysql.png') }}" class="tech-logo" alt="MySQL">
-                    <img src="{{ asset('images/tech/mongodb.png') }}" class="tech-logo" alt="MongoDB">
-                    <img src="{{ asset('images/tech/codeigniter.png') }}" class="tech-logo" alt="CodeIgniter">
-                    <img src="{{ asset('images/tech/yii.png') }}" class="tech-logo" alt="Yii">
+                    <img width="171" height="128" src="{{ asset('images/tech/html.webp') }}" class="tech-logo" alt="HTML">
+                    <img width="800" height="600" src="{{ asset('images/tech/css.webp') }}" class="tech-logo" alt="CSS">
+                    <img width="800" height="600" src="{{ asset('images/tech/javascript.webp') }}" class="tech-logo" alt="JavaScript">
+                    <img width="171" height="128" src="{{ asset('images/tech/react.webp') }}" class="tech-logo" alt="React">
+                    <img width="171" height="128" src="{{ asset('images/tech/angular.webp') }}" class="tech-logo" alt="Angular">
+                    <img width="171" height="128" src="{{ asset('images/tech/php.webp') }}" class="tech-logo" alt="PHP">
+                    <img width="171" height="128" src="{{ asset('images/tech/python.webp') }}" class="tech-logo" alt="Python">
+                    <img width="171" height="128" src="{{ asset('images/tech/nodejs.webp') }}" class="tech-logo" alt="Node.js">
+                    <img width="128" height="128" src="{{ asset('images/tech/laravel.webp') }}" class="tech-logo" alt="Laravel">
+                    <img width="171" height="128" src="{{ asset('images/tech/wordpress.webp') }}" class="tech-logo" alt="WordPress">
+                    <img width="171" height="128" src="{{ asset('images/tech/shopify.webp') }}" class="tech-logo" alt="Shopify">
+                    <img width="800" height="600" src="{{ asset('images/tech/mysql.webp') }}" class="tech-logo" alt="MySQL">
+                    <img width="800" height="600" src="{{ asset('images/tech/mongodb.webp') }}" class="tech-logo" alt="MongoDB">
+                    <img width="171" height="128" src="{{ asset('images/tech/codeigniter.webp') }}" class="tech-logo" alt="CodeIgniter">
+                    <img width="202" height="249" src="{{ asset('images/tech/yii.webp') }}" class="tech-logo" alt="Yii">
 
 
                     <!-- DUPLICATE SET (FOR LOOP) -->
-                    <img src="{{ asset('images/tech/html.png') }}" class="tech-logo" alt="HTML">
-                    <img src="{{ asset('images/tech/css.png') }}" class="tech-logo" alt="CSS">
-                    <img src="{{ asset('images/tech/javascript.png') }}" class="tech-logo" alt="JavaScript">
-                    <img src="{{ asset('images/tech/react.png') }}" class="tech-logo" alt="React">
-                    <img src="{{ asset('images/tech/angular.png') }}" class="tech-logo" alt="Angular">
-                    <img src="{{ asset('images/tech/php.png') }}" class="tech-logo" alt="PHP">
-                    <img src="{{ asset('images/tech/python.png') }}" class="tech-logo" alt="Python">
-                    <img src="{{ asset('images/tech/nodejs.png') }}" class="tech-logo" alt="Node.js">
-                    <img src="{{ asset('images/tech/laravel.png') }}" class="tech-logo" alt="Laravel">
-                    <img src="{{ asset('images/tech/wordpress.png') }}" class="tech-logo" alt="WordPress">
-                    <img src="{{ asset('images/tech/shopify.png') }}" class="tech-logo" alt="Shopify">
-                    <img src="{{ asset('images/tech/mysql.png') }}" class="tech-logo" alt="MySQL">
-                    <img src="{{ asset('images/tech/codeigniter.png') }}" class="tech-logo" alt="CodeIgniter">
-                    <img src="{{ asset('images/tech/yii.png') }}" class="tech-logo" alt="Yii">
+                    <img width="171" height="128" src="{{ asset('images/tech/html.webp') }}" class="tech-logo" alt="HTML">
+                    <img width="800" height="600" src="{{ asset('images/tech/css.webp') }}" class="tech-logo" alt="CSS">
+                    <img width="800" height="600" src="{{ asset('images/tech/javascript.webp') }}" class="tech-logo" alt="JavaScript">
+                    <img width="171" height="128" src="{{ asset('images/tech/react.webp') }}" class="tech-logo" alt="React">
+                    <img width="171" height="128" src="{{ asset('images/tech/angular.webp') }}" class="tech-logo" alt="Angular">
+                    <img width="171" height="128" src="{{ asset('images/tech/php.webp') }}" class="tech-logo" alt="PHP">
+                    <img width="171" height="128" src="{{ asset('images/tech/python.webp') }}" class="tech-logo" alt="Python">
+                    <img width="171" height="128" src="{{ asset('images/tech/nodejs.webp') }}" class="tech-logo" alt="Node.js">
+                    <img width="128" height="128" src="{{ asset('images/tech/laravel.webp') }}" class="tech-logo" alt="Laravel">
+                    <img width="171" height="128" src="{{ asset('images/tech/wordpress.webp') }}" class="tech-logo" alt="WordPress">
+                    <img width="171" height="128" src="{{ asset('images/tech/shopify.webp') }}" class="tech-logo" alt="Shopify">
+                    <img width="800" height="600" src="{{ asset('images/tech/mysql.webp') }}" class="tech-logo" alt="MySQL">
+                    <img width="171" height="128" src="{{ asset('images/tech/codeigniter.webp') }}" class="tech-logo" alt="CodeIgniter">
+                    <img width="202" height="249" src="{{ asset('images/tech/yii.webp') }}" class="tech-logo" alt="Yii">
 
                 </div>
 

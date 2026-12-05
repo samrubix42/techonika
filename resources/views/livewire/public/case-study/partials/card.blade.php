@@ -5,7 +5,7 @@
 
     <div class="relative aspect-[16/10] overflow-hidden bg-neutral-900">
         @if ($caseStudy->featured_image)
-            <img src="{{ asset('storage/' . $caseStudy->featured_image) }}" alt="{{ $caseStudy->project_name }}" loading="lazy"
+            <img src="{{ asset('storage/' . $caseStudy->featured_image) }}" alt="{{ $caseStudy->project_name }}" width="1600" height="1000" loading="lazy" decoding="async"
                 class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
         @else
             <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-primary/20 to-transparent">

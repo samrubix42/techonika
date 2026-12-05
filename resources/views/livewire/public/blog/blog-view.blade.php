@@ -4,6 +4,10 @@
     <meta name="keywords" content="{{ $post->meta_keywords ?? 'blog, tech article, web development, digital marketing' }}">
 @endsection
 
+@section('breadcrumb')
+    <x-breadcrumb :items="\App\Support\Breadcrumbs::for('blog', $post ? [['label' => $post->title, 'url' => route('blog.view', $post->slug)]] : [])" />
+@endsection
+
 <div class="w-full bg-black text-white min-h-screen relative py-20 overflow-hidden">
 
     <!-- BACKGROUND GLOW -->
