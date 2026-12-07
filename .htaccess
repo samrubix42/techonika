@@ -19,19 +19,34 @@ ServerSignature Off
     RewriteEngine On
 
     # -----------------------------------------------------------------
-    #  Canonical host: everything -> https://www.techonika.com (301, one hop)
-    #  Only matches techonika.com hosts, so localhost / staging are unaffected.
+    #  Canonical URL: https://www.techonika.com/page  (no trailing slash)
+    #  Every variant reaches it in ONE 301 hop; query strings are kept.
+    #  Only techonika.com hosts are forced to https+www, so localhost / staging are unaffected.
     #  X-Forwarded-Proto check avoids a redirect loop behind Cloudflare / a proxy.
+    #  Nothing on the site links to a trailing-slash URL, so no rule can bounce back -> no loop.
     # -----------------------------------------------------------------
-    # http(s)://techonika.com/...  ->  https://www.techonika.com/...
-    RewriteCond %{HTTP_HOST} ^techonika\.com$ [NC]
-    RewriteRule ^ https://www.techonika.com%{REQUEST_URI} [R=301,L,NE]
 
-    # http://www.techonika.com/...  ->  https://www.techonika.com/...
+    # 1) Trailing slash (not a real folder, not the homepage)
+    #    http(s)://(www.)techonika.com/page/  ->  https://www.techonika.com/page
+    RewriteCond %{HTTP_HOST} ^(?:www\.)?techonika\.com$ [NC]
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} ^(/.*?)/+$
+    RewriteRule ^ https://www.techonika.com%1 [R=301,L]
+
+    #    any other host (local / staging): /page/ -> /page on the same host
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} ^(/.*?)/+$
+    RewriteRule ^ %1 [R=301,L]
+
+    # 2) Non-www -> www  (http(s)://techonika.com/page -> https://www.techonika.com/page)
+    RewriteCond %{HTTP_HOST} ^techonika\.com$ [NC]
+    RewriteRule ^ https://www.techonika.com%{REQUEST_URI} [R=301,L]
+
+    # 3) http -> https on www
     RewriteCond %{HTTP_HOST} ^www\.techonika\.com$ [NC]
     RewriteCond %{HTTPS} !=on
     RewriteCond %{HTTP:X-Forwarded-Proto} !=https
-    RewriteRule ^ https://www.techonika.com%{REQUEST_URI} [R=301,L,NE]
+    RewriteRule ^ https://www.techonika.com%{REQUEST_URI} [R=301,L]
 
     # Never serve internal folders directly
     # (/storage/<uploads> is NOT blocked - it serves public uploads via public/storage)

@@ -39,6 +39,91 @@
 
     <link rel="canonical" href="{{ url()->current() }}" />
 
+    {{-- Default Open Graph / Twitter tags. A page's own tags in @section('meta') come first above, so they win. --}}
+    <meta property="og:site_name" content="Techonika">
+    <meta property="og:url" content="{{ url()->current() }}">
+    <meta property="og:image" content="https://www.techonika.com/images/techonika-og-banner.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Techonika - Web Development, Mobile Apps, Web Design, Digital Marketing and Branding">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@techonika">
+    <meta name="twitter:image" content="https://www.techonika.com/images/techonika-og-banner.jpg">
+
+    {{-- Organization + WebSite schema (site-wide) --}}
+    @verbatim
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["Organization", "ProfessionalService"],
+          "@id": "https://www.techonika.com/#organization",
+          "name": "Techonika",
+          "url": "https://www.techonika.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.techonika.com/logo.png",
+            "width": 400,
+            "height": 110
+          },
+          "image": "https://www.techonika.com/images/techonika-og-banner.jpg",
+          "description": "Techonika is a digital agency based in Greater Noida West specializing in web development, mobile app development, web designing, digital marketing, and online branding.",
+          "telephone": "+91-8810599816",
+          "email": "info@techonika.com",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "T22A, Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida West",
+            "addressLocality": "Greater Noida",
+            "addressRegion": "Uttar Pradesh",
+            "postalCode": "201318",
+            "addressCountry": "IN"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "10:00",
+              "closes": "19:00"
+            }
+          ],
+          "areaServed": [
+            { "@type": "City", "name": "Greater Noida" },
+            { "@type": "City", "name": "Noida" },
+            { "@type": "Country", "name": "India" }
+          ],
+          "sameAs": [
+            "https://www.facebook.com/techonika",
+            "https://www.instagram.com/techonika",
+            "https://www.linkedin.com/company/techonika/",
+            "https://in.pinterest.com/techonika/",
+            "https://x.com/techonika"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Digital & Development Services",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Development", "url": "https://www.techonika.com/website-development-company-in-noida" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile App Development", "url": "https://www.techonika.com/mobile-app-development-company-in-noida" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Designing", "url": "https://www.techonika.com/website-designing-company-in-noida" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Digital Marketing", "url": "https://www.techonika.com/digital-marketing-agency-in-noida" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Online Branding", "url": "https://www.techonika.com/branding-agency-in-noida" } }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.techonika.com/#website",
+          "url": "https://www.techonika.com/",
+          "name": "Techonika",
+          "publisher": { "@id": "https://www.techonika.com/#organization" }
+        }
+      ]
+    }
+    </script>
+    @endverbatim
+
     <!-- Fonts (Montserrat is the only text font used) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

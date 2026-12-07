@@ -11,6 +11,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Runs before sessions/DB: /page/ -> 301 -> /page
+        $middleware->prepend(\App\Http\Middleware\RemoveTrailingSlash::class);
+
         $middleware->web(append: [
             \App\Http\Middleware\SecurityHeaders::class,
         ]);
