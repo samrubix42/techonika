@@ -1,6 +1,6 @@
 @section('meta')
-<title>Techonika | Web, Mobile App Development & Digital Marketing Agency in Greater Noida</title>
-<meta name="description" content="Techonika offers custom web development, Android & iOS mobile apps, semantic SEO, and branding solutions in Greater Noida and Noida. Build scalable digital products with our team.">
+<title>Web Development & Digital Marketing Company in Greater Noida</title>
+<meta name="description" content="Techonika is a digital solutions provider offering web development, digital marketing, SEO, graphic designing, and IT services in Greater Noida to help businesses grow online.">
 @endsection
 
 @section('og_title', 'Techonika | Web, Mobile App & Digital Marketing Agency')
