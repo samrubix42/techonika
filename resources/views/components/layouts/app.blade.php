@@ -21,6 +21,32 @@
     </script>
 
     <!-- End Google Tag Manager -->
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1640963953830485');
+        fbq('track', 'PageView');
+
+        // Pages opened via Livewire wire:navigate don't reload, so count those page views too.
+        // (livewire:navigated also fires on the first load, which is already tracked above.)
+        (function () {
+            var first = true;
+            document.addEventListener('livewire:navigated', function () {
+                if (first) { first = false; return; }
+                fbq('track', 'PageView');
+            });
+        })();
+    </script>
+    <!-- End Meta Pixel Code -->
+
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -32,23 +58,58 @@
     <meta name="keywords" content="web development, digital marketing, SEO services, graphic designing, web designing, mobile app development">
     @endif
 
-    <meta name="author" content="Technonika">
+    <meta name="author" content="Techonika">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+    <!-- Geo tags (local SEO) -->
+    <meta name="geo.region" content="IN-UP">
+    <meta name="geo.placename" content="Greater Noida">
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
 
-    <link rel="canonical" href="{{ url()->current() }}" />
+    @php
+        // Canonical URL for every page: https://www.techonika.com/ for the homepage,
+        // https://www.techonika.com/page (no trailing slash, no query string) for everything else.
+        $canonicalBase = app()->environment('production') ? 'https://www.techonika.com' : rtrim(url('/'), '/');
+        $canonicalPath = rtrim(request()->getPathInfo(), '/');
+        $canonicalUrl = $canonicalBase . ($canonicalPath === '' ? '/' : $canonicalPath);
+        $ogImage = trim($__env->yieldContent('og_image')) ?: 'https://www.techonika.com/images/techonika-og-banner.jpg';
+    @endphp
+    <link rel="canonical" href="{{ $canonicalUrl }}">
 
-    {{-- Default Open Graph / Twitter tags. A page's own tags in @section('meta') come first above, so they win. --}}
+    {{--
+        Open Graph / Facebook / LinkedIn / WhatsApp + Twitter.
+        Pages set their own values with @section('og_title', '...'), @section('og_description', '...'),
+        @section('og_type', 'article') and @section('og_image', '...'). Defaults: website + the OG banner.
+    --}}
+    <meta property="og:type" content="@yield('og_type', 'website')">
     <meta property="og:site_name" content="Techonika">
-    <meta property="og:url" content="{{ url()->current() }}">
-    <meta property="og:image" content="https://www.techonika.com/images/techonika-og-banner.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Techonika - Web Development, Mobile Apps, Web Design, Digital Marketing and Branding">
+    <meta property="og:url" content="{{ $canonicalUrl }}">
+    @hasSection('og_title')
+        <meta property="og:title" content="@yield('og_title')">
+    @endif
+    @hasSection('og_description')
+        <meta property="og:description" content="@yield('og_description')">
+    @endif
+    <meta property="og:image" content="{{ $ogImage }}">
+    @unless (trim($__env->yieldContent('og_image')))
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Techonika - Web Development, Mobile Apps, Web Design, Digital Marketing and Branding">
+    @endunless
+    <meta property="og:locale" content="en_IN">
+
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@techonika">
-    <meta name="twitter:image" content="https://www.techonika.com/images/techonika-og-banner.jpg">
+    <meta name="twitter:url" content="{{ $canonicalUrl }}">
+    @hasSection('og_title')
+        <meta name="twitter:title" content="@yield('og_title')">
+    @endif
+    @hasSection('og_description')
+        <meta name="twitter:description" content="@yield('og_description')">
+    @endif
+    <meta name="twitter:image" content="{{ $ogImage }}">
 
     {{-- Organization + WebSite schema (site-wide) --}}
     @verbatim
@@ -190,6 +251,10 @@
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFTJW3BS"
             height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
+    <!-- Meta Pixel (noscript) -->
+    <noscript><img height="1" width="1" style="display:none" alt=""
+            src="https://www.facebook.com/tr?id=1640963953830485&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel (noscript) -->
 
     <!-- Header -->
     <livewire:includes.header />

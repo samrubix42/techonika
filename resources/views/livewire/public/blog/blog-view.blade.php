@@ -4,6 +4,15 @@
     <meta name="keywords" content="{{ $post->meta_keywords ?? 'blog, tech article, web development, digital marketing' }}">
 @endsection
 
+@if ($post)
+    @section('og_type', 'article')
+    @section('og_title', $post->meta_title ?? $post->title)
+    @section('og_description', $post->meta_description ?? Str::limit(strip_tags($post->description), 160))
+    @if ($post->featured_image)
+        @section('og_image', asset('storage/' . $post->featured_image))
+    @endif
+@endif
+
 @section('breadcrumb')
     <x-breadcrumb :items="\App\Support\Breadcrumbs::for('blog', $post ? [['label' => $post->title, 'url' => route('blog.view', $post->slug)]] : [])" />
 @endsection

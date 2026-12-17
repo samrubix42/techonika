@@ -1,8 +1,10 @@
 @section('meta')
-<title>Technonika - Leading Web Development & Digital Marketing Company</title>
-<meta name="description" content="Technonika is a premier digital solutions provider offering web development, digital marketing, SEO, graphic designing, and IT services to help businesses grow online.">
-<meta name="keywords" content="web development company, digital marketing services, SEO services, graphic designing, web designing company, IT solutions, Technonika">
+<title>Techonika | Web, Mobile App Development & Digital Marketing Agency in Greater Noida</title>
+<meta name="description" content="Techonika offers custom web development, Android & iOS mobile apps, semantic SEO, and branding solutions in Greater Noida and Noida. Build scalable digital products with our team.">
 @endsection
+
+@section('og_title', 'Techonika | Web, Mobile App & Digital Marketing Agency')
+@section('og_description', 'Custom web development, mobile applications, digital marketing, search engine optimization, and branding services tailored for growing businesses in Noida & Greater Noida.')
 
 <div>
     <section class="relative bg-black overflow-hidden">

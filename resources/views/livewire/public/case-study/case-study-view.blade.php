@@ -8,13 +8,14 @@
 @section('meta')
     <title>{{ $caseStudy->meta_title ?: $caseStudy->project_name . ' | Case Study | Technonika' }}</title>
     <meta name="description" content="{{ $description }}">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="{{ $caseStudy->meta_title ?: $caseStudy->project_name }}">
-    <meta property="og:description" content="{{ $description }}">
-    @if ($caseStudy->featured_image)
-        <meta property="og:image" content="{{ asset('storage/' . $caseStudy->featured_image) }}">
-    @endif
 @endsection
+
+@section('og_type', 'article')
+@section('og_title', $caseStudy->meta_title ?: $caseStudy->project_name)
+@section('og_description', $description)
+@if ($caseStudy->featured_image)
+    @section('og_image', asset('storage/' . $caseStudy->featured_image))
+@endif
 
 @section('breadcrumb')
     <x-breadcrumb :items="\App\Support\Breadcrumbs::for('case-studies', [['label' => $caseStudy->project_name, 'url' => route('case-study.view', $caseStudy->slug)]])" />
